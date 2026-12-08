@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+matplotlib
+split-folders   # only to recreate the COVID CT train/val/test split
+jupyter
