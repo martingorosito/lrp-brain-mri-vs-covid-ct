@@ -1,0 +1,10 @@
+# Image datasets and model weights (not redistributed, see data/README.md)
+data/*/
+models/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
